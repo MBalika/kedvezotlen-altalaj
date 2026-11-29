@@ -5,6 +5,10 @@ Az angol változat a magyar forrásból készül: az i18n/apply.mjs a fordítás
 JS-karakterláncok) az i18n/en_*.tsv párjai szerint cseréli (.en/ mappába), és abból épül az en.html.
 Hiányzó fordításnál az angol build leáll, a hiányzó egységek a missing.tsv-be kerülnek.
 """
+def _kp(h):  # frissítéskor ugyanott marad az oldal (közös keep-pos.min.js a <head> elején)
+    import pathlib as _p
+    js = (_p.Path(__file__).resolve().parent / 'keep-pos.min.js').read_text(encoding='utf-8')
+    return h if '/*keep-pos*/' in h else h.replace('<head>', '<head>\n<script>' + js + '</script>', 1)
 import subprocess, os, sys, re, shutil, glob
 root = os.path.dirname(os.path.abspath(__file__))
 os.chdir(root)
@@ -49,7 +53,7 @@ def build(src, out, lang):
 </body>
 </html>
 '''
-    open(f'{out}.html', 'w').write(full)
+    open(f'{out}.html', 'w').write(_kp(full))
     if lang == 'hu': open('dist/artifact.html', 'w').write(head_common + body + f'\n<script>{js}</script>\n')
     print(os.path.basename(out) + '.html', len(full) // 1024, 'KB')
 
