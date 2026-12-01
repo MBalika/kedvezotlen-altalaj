@@ -66,8 +66,6 @@ c2c8bec	Damage caused by expansive clay typically appears after a long dry summe
 2f0301a	A partial basement is the worst solution on such ground.
 c033c9a	The depth of seasonal movement is about 2–2.5 m.
 3c1b8d0	The foundation level should not be closer than this to the ground surface.
-f76a48e	Swelling clay can lift a lightly loaded building.
-bd36f50	In wetter weather the swelling clay lifts the lightly loaded building, and the cracks narrow.
 ddae544	On expansive clay it is mainly the superstructure that should be strengthened, not the foundation.
 d2e241b	The other way round: the foundation should take the bending and tension, not the superstructure – strengthen the foundation instead.
 1cb3470	A poplar near the house is favourable, because its roots stabilise the clay.
@@ -78,7 +76,6 @@ d2e241b	The other way round: the foundation should take the bending and tension,
 17696bb	This is why wine cellars could be dug into it. Soaked, however, it collapses.
 dfc1811	Collapse is cyclic: after the water is removed, the soil rises again.
 d878dea	Collapse happens once and is irreversible.
-9b9b2bc	A soil is at risk of collapse if the collapse coefficient exceeds 0.01.
 5acf803	Loose, uncompacted fill less than 8–10 years old can also collapse.
 9b1e71f	This is why it counts as a collapsible soil.
 6b6cd4b	Wet, saturated loess can collapse under its bare load alone.
@@ -110,8 +107,6 @@ f70b263	In made ground, cement grouting should be carried out from the bottom up
 0523fd1	Sandy gravel, crushed stone, crushed concrete or stabilised transitional or cohesive soil.
 f9dd1be	Of the organic soils, peat is the most dangerous.
 f892a94	But silts and clays with a higher organic content are also unfavourable.
-32cff69	The water content of organic soil can be several hundred per cent.
-69f2033	w > 50–70%, but it can be several hundred %.
 dc701d9	The oedometer modulus of organic soil is high.
 1df29de	On organic soil, consolidation is slow because of the low permeability.
 9a56048	k is small, consolidation is slow.

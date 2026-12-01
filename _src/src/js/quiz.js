@@ -46,36 +46,35 @@ export function detective() {
 
 export function trueFalse() {
   const box = $('#tfGame'); if (!box) return;
-  let order, idx, res;
-  function start() { order = TF.map((_, i) => i).sort(() => Math.random() - 0.5); idx = 0; res = []; render(); }
-  function render() {
-    box.innerHTML = '';
-    const card = h('div', { class: 'tf-card' });
-    const dots = h('div', { class: 'tf-dots' }, ...order.map((_, i) => h('i', { class: (res[i] === true ? 'ok' : res[i] === false ? 'no' : '') + (i === idx ? ' cur' : '') })));
-    if (idx >= order.length) {
-      const ok = res.filter(Boolean).length; const pct = Math.round(ok / order.length * 100);
-      card.append(h('div', { class: 'tf-meta' }, h('span', {}, 'Eredmény')),
-        h('div', { class: 'tf-stmt' }, `${ok} / ${order.length} helyes válasz (${pct}%)`),
-        h('p', { class: 'muted' }, pct >= 90 ? 'Kiváló! Ezzel a tudással nyugodtan alapozhatsz kedvezőtlen talajra is.' : pct >= 70 ? 'Jó eredmény. Nézd át azokat a fejezeteket, ahol hibáztál.' : 'Érdemes még egyszer átnézni a fejezeteket, majd újra próbálkozni.'),
-        h('div', { class: 'tf-btns' }, h('button', { type: 'button', onclick: start }, 'Újrakezdés')), dots);
-      box.append(card); return;
-    }
-    const [stmt, val, exp] = TF[order[idx]];
-    const fb = h('div', {});
-    const next = h('button', { class: 'btn primary', type: 'button', style: 'margin-top:14px', hidden: true }, idx === order.length - 1 ? 'Eredmény' : 'Következő állítás →');
-    next.addEventListener('click', () => { idx++; render(); });
-    const answer = (v) => {
-      if (res[idx] !== undefined) return; const ok = v === val; res[idx] = ok;
-      fb.className = 'tf-fb ' + (ok ? 'ok' : 'no'); fb.innerHTML = ''; fb.append(h('b', {}, (ok ? 'Helyes! ' : 'Nem jó. ') + (val ? 'Igaz.' : 'Hamis.') + ' '), exp);
-      next.hidden = false; $$('.tf-btns button', card).forEach(b => b.disabled = true);
-      dots.children[idx].className = ok ? 'ok cur' : 'no cur'; next.focus();
-    };
-    const ok = res.filter(Boolean).length;
-    card.append(h('div', { class: 'tf-meta' }, h('span', {}, `${idx + 1}. állítás / ${order.length}`), h('span', {}, `${ok} helyes eddig`)),
-      h('div', { class: 'tf-stmt' }, stmt),
-      h('div', { class: 'tf-btns' }, h('button', { type: 'button', class: 't', onclick: () => answer(true) }, 'Igaz'), h('button', { type: 'button', class: 'f', onclick: () => answer(false) }, 'Hamis')),
-      fb, next, dots);
-    box.append(card);
-  }
-  start();
+  // negyven állítás egy listában, a fejezetek sorrendjében; ragadós eredménysáv (megválaszolva, helyes, Újrakezdés)
+  let done, ok;
+  const score = h('span', { class: 'tf-score' });
+  const bar = h('i', {});
+  const reset = h('button', { class: 'btn small', type: 'button' }, 'Újrakezdés');
+  const head = h('div', { class: 'tf-bar' }, h('div', { class: 'tf-sc' }, score, h('div', { class: 'bar' }, bar)), reset);
+  const grid = h('div', { class: 'tf-grid' });
+  box.innerHTML = ''; box.append(head, grid);
+  const upd = () => {
+    const pct = done ? Math.round(ok / done * 100) : 0;
+    score.innerHTML = `<b>${ok}</b> helyes a megválaszolt <b>${done}</b>-ből (összesen ${TF.length})` + (done === TF.length ? ` · ${pct >= 90 ? 'kiváló!' : pct >= 70 ? 'jó eredmény.' : 'érdemes átnézni a fejezeteket.'}` : '');
+    bar.style.width = (done / TF.length * 100) + '%';
+  };
+  const build = () => {
+    done = 0; ok = 0; grid.innerHTML = '';
+    TF.forEach(([stmt, val, exp], i) => {
+      const fb = h('p', { class: 'tf-x' });
+      const bt = h('button', { type: 'button', class: 't' }, 'Igaz'), bf = h('button', { type: 'button', class: 'f' }, 'Hamis');
+      const card = h('div', { class: 'tf-item' }, h('p', { class: 'tf-s' }, h('span', { class: 'n mono' }, String(i + 1).padStart(2, '0')), stmt), h('div', { class: 'tf-btns' }, bt, bf), fb);
+      const answer = (v) => {
+        if (card.dataset.done) return; card.dataset.done = '1'; done++; const right = v === val; if (right) ok++;
+        card.classList.add(right ? 'ok' : 'no'); (val ? bt : bf).classList.add('right'); if (!right) (v ? bt : bf).classList.add('wrong'); bt.disabled = bf.disabled = true;
+        fb.innerHTML = ''; fb.append(h('b', {}, (right ? 'Helyes. ' : 'Nem egészen. ') + (val ? 'Igaz. ' : 'Hamis. ')), exp); upd();
+      };
+      bt.addEventListener('click', () => answer(true)); bf.addEventListener('click', () => answer(false));
+      grid.append(card);
+    });
+    upd();
+  };
+  reset.addEventListener('click', build);
+  build();
 }

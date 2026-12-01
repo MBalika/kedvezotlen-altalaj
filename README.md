@@ -7,7 +7,7 @@ Egyoldalas, statikus oktatási weboldal négy kedvezőtlen talajtípusról:
 3. **Feltöltések**
 4. **Szerves talajok (tőzeg, szerves iszap)**
 
-Tartalom: részletes magyarázatok, ábrák, interaktív kísérletek (ödométer, Venn-diagram, konszolidációs görbe, feszültségi hagymák…), fejezetenként egy 3D szimulátor csúszkákkal, animációs videók, kvízek, talajdetektív és igaz/hamis teszt.
+Tartalom: részletes magyarázatok, ábrák, interaktív kísérletek (ödométer, Venn-diagram, konszolidációs görbe, feszültségi hagymák…), fejezetenként egy 3D szimulátor csúszkákkal, animációs videók, kvízek, talajdetektív, a végén „Teszt és fogalomtár” (rendező játék, 40 igaz/hamis állítás egy listában, 54 fogalmas, kereshető fogalomtár ugrással a fogalom helyére – `_src/src/js/teszt.js`).
 
 - `index.html` – a teljes oldal (CSS és JS beágyazva, a three.js r169 is)
 - `assets/` – videóposzterek

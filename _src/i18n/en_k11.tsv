@@ -1,0 +1,167 @@
+6fff024	<a href="#top">↑ Back to the top</a>
+0c3efeb	The 54 terms of this page in alphabetical order. Search for a word or filter by soil, and use the “Go to the chapter” link to see where the term appears in the material.
+7c0ac98	Terms from A to Z <span class="tag">03 · glossary</span>
+3118c38	The statements follow the order of the chapters: expansive clay, collapsible soil, made ground, organic soil. Answer all of them – your score is shown in the sticky bar.
+4aa5b12	Forty statements <span class="tag">02 · true/false</span>
+8c037ec	Each decision or situation appears in one of the chapters. Drag the cards into the right box, or tap a card and then the box.
+742b2b1	Does it help or harm? <span class="tag">01 · sorting game</span>
+a0b6d35	Check how much you remember about the four soils! First decide whether fourteen decisions help, then whether forty statements are true – you get a short explanation after every answer. At the end, the searchable glossary helps you revise.
+f0e99fc	Test and glossary
+219bdb3	Knowledge check · sorting game · true/false · glossary
+3a55b62	<a class="btn primary" href="#terfogatvaltozo">Start with clay</a>⏎          <a class="btn" href="#sim-clay">3D soil lab</a>⏎          <a class="btn" href="#teszt">Test and glossary</a>
+ef672ef	<a href="#bevezeto" data-nav="bevezeto">Introduction</a>⏎      <a href="#terfogatvaltozo" data-nav="terfogatvaltozo" data-ch="1"><i></i>Expansive</a>⏎      <a href="#roskadekony" data-nav="roskadekony" data-ch="2"><i></i>Collapsible</a>⏎      <a href="#feltoltes" data-nav="feltoltes" data-ch="3"><i></i>Made ground</a>⏎      <a href="#szerves" data-nav="szerves" data-ch="4"><i></i>Organic soil</a>⏎      <a href="#osszevetes" data-nav="osszevetes">Comparison</a>⏎      <a href="#teszt" data-nav="teszt">Test</a>
+c184ca7	The other way round: as it dries out, peat shrinks considerably and decomposes, and the ground and the building settle. Dynamic actions and fluctuating groundwater are dangerous too.
+3b3c078	A permanent lowering of the groundwater benefits organic soil, because it dries out and becomes firm.
+2f5caf3	w > 50–70%, but it can be several hundred per cent; up to 2000% for fibrous peat.
+ad07b4a	The water content of organic soil rarely exceeds 30%.
+1c80a81	It is at risk of collapse as soon as iᵣ = Δh/h > 0.01 (1%).
+e1d51ac	A soil is at risk of collapse only if the collapse coefficient exceeds 0.1.
+1a94c4f	The other way round: 83% of the damage occurs in single-storey, 13% in two-storey and only 4% in three-storey buildings – a higher contact pressure counteracts the swelling pressure.
+57bdd2b	Expansive clay damages multi-storey buildings the most.
+261c91c	Quite the opposite: these are weak soils from the outset, and they are relatively easy and unambiguous to recognise if the investigation is thorough enough. Expansive clay and loess are the ones that look capable of carrying loads.
+6760fbd	Organic soils and made ground look capable of carrying loads, so they are hard to recognise.
+8ec20ac	it is worth going through the chapters again.
+dd158bb	a good result.
+93bdd4c	excellent!
+e00bb18	<b>${ok}</b> correct out of <b>${done}</b> answered (${TF.length} in total)
+14219de	No match – try a shorter part of the word.
+cf9fd72	Go to the chapter →
+efc68e8	Filter by soil
+221e52f	Search the glossary
+b131de7	Search the terms… (e.g. loess, methane, peat)
+23dd0cd	If the peat is near the surface, it is used to found on the competent soil below the organic layer – or (partial) soil replacement is applied.
+9be6d53	Deepened shallow foundation
+e30b61a	A lateral load placed at the toe of an embankment that protects against bearing failure. At Kaposvár the embankment on the peat was built in steps, with berms.
+7fe38b1	Counterweight berm
+7132ec1	Onion-shaped curves below the footing joining points with the same σ<sub>z</sub>/q ratio (after Boussinesq); the 0.2 q isobar is shallower under a narrow footing.
+73829e0	Stress bulb
+fad3b55	The depth down to which a load causes significant stress. It is smaller under a narrower footing, so less stress reaches the organic layer.
+6ec2fa7	Influence depth
+d3f3dd0	Soil in good condition covering the organic layer, often sand or silty sand. In that case the option of a shallow foundation must be examined first.
+29d7338	Cover layer
+4265b6d	Compression that continues long – even for decades – after consolidation, because of the decomposition of the organic matter.
+a18d51c	Secondary compression
+9a4ec3e	The time-dependent compression of a saturated soil as the pore water drains out; slow in organic soil because of the small k.
+06d1d79	Consolidation
+3986b84	It shows how fast water can drain out of the soil. It is small in organic soil, so consolidation is slow.
+fce10ef	Permeability – k
+058a5b8	A modulus describing the compressibility of soil without lateral strain. In peat it is only 300–2000 kPa, so the same load causes many times more settlement.
+e6fb4ca	Oedometer modulus – E<sub>oed</sub>
+8a2f3c4	The most dangerous organic soil: a water-filled fibrous skeleton with a water content of several hundred per cent – up to 2000% for fibrous peat.
+71309a9	A dark, light, very wet, often fibrous soil. Along with made ground it causes the most damage.
+d2b5fec	40% of the damaged structural elements, 57% of the partition walls and 70% of the floors stood on made ground; 87% of the damage was triggered by water.
+9de9594	Damage statistics in Hungary
+1bbfe04	It must be done from the top downwards, with a small amount of bentonite – the cement placed in the ground fills the voids of the made ground.
+1e35d6f	Cement grouting in made ground
+f53a59a	It displaces and compacts the surrounding soil, and also acts as a stiffening element below the structure.
+005909c	Dropping a heavy plate: made ground 2–4 m thick can be compacted with it. On collapsible soil, 3–5 tonne plates are dropped from 3–5 m.
+76d19c1	Surface compaction equipment: a plate compactor can compact layers 10–30 cm thick, a vibratory roller 30–50 cm.
+3744eef	It must be avoided on made ground: the new part settles differently from the old one and cracks at the junction.
+5a01591	Adjoining extension
+2a7db8f	On made ground, depending on its condition, the contact pressure should not exceed 150–200 kPa.
+b234027	It forms an explosive mixture with air between 5 and 15 per cent by volume; it collects in cellars, under floors and at service entries. Loscoe, 1986: a house exploded.
+20e92ad	Methane
+19ee775	The gas formed from decomposing organic matter, roughly half methane and half carbon dioxide; toxic gases (e.g. cyanide) can also form.
+c95429d	Landfill gas
+be63b8e	Uncompacted made ground less than 8–10 years old: very dangerous, and it may collapse too.
+d16c480	Made ground containing household waste is always very dangerous: it decomposes, produces gas and settles for a long time.
+80b9aad	Municipal waste
+1001507	An artificially created, heterogeneous layer in former brickworks pits, quarries, moats, slag heaps and landfills. Its density and compressibility vary within wide limits.
+be3639d	Heat treatment that strengthens the structure of collapsible soil; it has fallen out of use for environmental reasons.
+e80695d	Soil burning
+2c9e1b7	Soil stabilisation with sodium silicate: one of the methods for improving collapsible soil over large areas.
+87fdbda	For loads over large areas – for example under a hall floor – one of the ways to improve collapsible soil; it is also an option for made ground.
+b1a7a70	Deep compaction (vibroflotation)
+4538d9f	The area is flooded between low dykes, then fill is placed on top, so the collapse takes place before construction.
+8115824	Flooding and preloading
+ac8f855	The sample is loaded at its natural water content and then flooded at the chosen load step; a collapsible sample then suffers a sudden additional compression.
+0323be5	Oedometer test with flooding
+1880802	i<sub>r</sub> = Δh / h: the ratio of the compression on flooding to the height of the sample. If i<sub>r</sub> > 0.01 (1%), the soil is at risk of collapse.
+0659505	Collapse coefficient – i<sub>r</sub>
+44ba08e	Collapsible soil, load and water together. If all three are present, widening the footing – increasing the safety against bearing failure – does not protect the building either.
+367a4fa	The three conditions of collapse
+e5c188d	A sudden, one-off, irreversible compression under load caused by wetting. Saturated loess can collapse under the load alone.
+147ec48	Collapse
+e3561d0	The large, tube-like pores of loess. The skeleton is held together by weak calcite and clay bridges, which water weakens – then the skeleton collapses.
+936b4fb	Macropore
+3e76791	Wind-blown silty fine sand with a loose fabric and a macroporous structure. It covers about a third of Hungary; when dry it can stand in a vertical face.
+f88880d	A soil that carries loads when dry but suddenly collapses when wetted; the movement is one-off and irreversible. Examples are loess, loose fine sand and fresh made ground.
+b9cc69d	Deepening the foundation of a cracked house in 1 m sections, alternately: the wall arches over the open pit, and the load is taken below the active zone.
+165b8e0	Underpinning in stages
+b437a2e	Poplar, willow, oak: their roots draw water from under the foundations and the clay shrinks. British experience shows that they can cause damage from as far as 25 m.
+919581d	High-water-demand tree
+e381d2d	The worst solution on expansive clay: the part with a basement is deep and the rest shallow, so the two parts move differently. A full basement is needed.
+3c06a6c	The upper part of the clay whose water content changes with the seasons, so it swells and shrinks. Below it the clay no longer moves – this is where the load must be taken.
+dc8ad85	Active zone
+de045d7	About 2–2.5 m: below it the water content of the soil no longer changes with the seasons. On expansive clay the foundation level should not be closer to the ground surface than this.
+d38ac8a	Depth of seasonal movement
+fdd90bc	In winter and spring the swelling clay lifts a lightly loaded building and the cracks close; by late summer and autumn shrinkage makes it settle and the cracks open.
+591ae5c	Seasonal movement
+cec692b	The pressure with which swelling clay lifts the load; for these clays it is above 100 kPa. A higher contact pressure counteracts it, which is why mainly small houses are damaged.
+3fdd1aa	The ratio of the change in length on drying; > 5% for expansive clay. Further criteria: volume change > 15%, specific swelling > 0.04.
+518612b	Linear shrinkage – z<sub>sl</sub>
+18f3066	The difference between the liquid limit and the plastic limit. For expansive clay I<sub>p</sub> > 30–35%.
+31378cc	Plasticity index – I<sub>p</sub>
+2729f64	Less active clay minerals: kaolinite hardly swells, illite moderately – montmorillonite swells the most.
+379570d	Kaolinite and illite
+44d1295	A platy clay mineral that takes up water between its layers: the lattice “opens up”, the soil swells strongly, and on drying it shrinks and cracks.
+e4a7156	A fat clay that swells when wetted and shrinks when it dries. Most lightly loaded buildings founded at insufficient depth on it are sooner or later damaged.
+ae4fa79	Ring beams, floor diaphragms, a foundation ring beam or reinforced footings: the building works as a whole and can bridge differential settlement without damage. A rule on loess, made ground and organic soil alike.
+876c88d	Improving the condition of the soil by compaction, stabilisation, replacement or displacement piles – with similar methods on collapsible soil and on made ground.
+c77aafe	Ground improvement
+2e9e496	Removing the poor soil and placing well-compactable granular material (sandy gravel, crushed stone, crushed concrete) compacted in layers; only possible above the groundwater level.
+34ec0c7	The ratio of the mass of water in the soil to the mass of the dry grains. Its change causes swelling, shrinkage and collapse – water is the common denominator of the four soils.
+184c32d	Water content – w
+cbd1669	Organic soil and made ground: low strength and highly compressible, generally unsuitable for carrying loads. They are relatively easy to recognise if the investigation is thorough enough.
+2dcc0c0	Expansive clay and collapsible loess: they look capable of carrying loads, but after construction an external effect – mainly a change in water content – changes their state, and the building moves unevenly.
+b1d850a	Soil that changes its state
+ee77263	A soil on which you cannot found “just like that”: expansive clay, collapsible loess, made ground and organic soil. Founding on them takes due care and expertise.
+218cb2b	Unfavourable ground
+4ea7f93	<b>Solution</b>Every decision is in its place. Press Start again to have another go.
+4b2efd3	<b>Get started!</b>Drag the cards into the right box – or tap a card and then the box.
+b966dde	<b>Done!</b>You have sorted all ${SRT.length} decisions, ${st.first} of them right first time.
+c6c9179	<b>✗ Not quite – ${it.t}</b>${it.e}
+0e0a8d2	Sorted: <b>${st.done}/${SRT.length}</b> · right first time: <b>${st.first}</b>
+90ea683	no protection, or a higher risk
+e830807	Harms
+ca1efc8	reduces the risk of damage
+00b7af0	Helps
+a0ba120	Decisions waiting to be sorted
+267d7d4	Solution
+73a0271	Drying peat shrinks and decomposes: the ground and the building settle (organic soil).
+15ecb23	A permanent lowering of the groundwater in a peat area
+f5de464	Under a wide footing the stress reaches deeper and the organic layer gets more load – the footing should be as narrow as possible (organic soil).
+bc0d652	A wide raft on the cover layer above the peat
+0760034	The next step is placed only when consolidation under the previous one has progressed enough – this is how the Kaposvár bypass was built (organic soil).
+43554ba	Building an embankment on peat in steps, with counterweight berms
+af95e0b	Under a narrower footing the influence depth is smaller, so less stress reaches the organic layer (organic soil).
+655f898	A narrow, shallow footing in the good sand layer above the peat
+6e207be	It must be avoided: the new part settles differently from the old one and cracks at the junction (made ground).
+de18895	An adjoining extension to a house standing on made ground
+463b305	A dropped tamping plate can compact a layer 2–4 m thick (a plate compactor only 10–30 cm) (made ground).
+1f618d0	A dropped tamping plate on 3 m of made ground
+39cda96	It does not protect: if soil, load and water are all present, increasing the safety against bearing failure does not prevent the sudden settlement (collapsible soil).
+4261398	Widening the footing when all three conditions of collapse are met
+6a5569a	Roof water must be carried away from the building in a closed drain – infiltrating water triggers collapse (collapsible soil).
+48943f7	A soakaway next to the house on collapsible soil
+6c56f87	The area is flooded and fill is placed on it, so the collapse takes place before construction (collapsible soil).
+d518c32	Flooding and preloading before construction
+f1fcecb	Ring beams and floors designed for wall settlement stiffen the building: the structure works as a whole even if the ground collapses locally (collapsible soil).
+bc773af	An RC ring beam and floor slab on every storey on loess
+602591c	The worst solution: the part with a basement is deep and the rest shallow, so the two parts move differently (expansive clay).
+d07afe5	A partial basement on swelling clay
+09cceb2	The roots of a high-water-demand tree draw water from under the foundations and the clay shrinks – it can cause damage from as far as 25 m (expansive clay).
+aca05e8	A poplar right next to the house
+603ff1c	Rainwater does not soak in beside the foundations, and the water content under the footing stays more even (expansive clay).
+9c1cff4	A 1.0–1.5 m wide pavement around the house, sloping outwards
+0bd35da	Below the depth of seasonal movement the water content no longer changes with the seasons, so the foundation does not move (expansive clay).
+d7c0add	Foundation level 2–2.5 m deep on swelling clay
+c045eed	Montmorillonite (smectite)
+7f17c73	Plate compactor, vibratory roller
+dd8b1a5	Basics
+59e63f7	All
+4e58769!	${n} / ${GL.length} terms
+5b0e9b3	True. 
+f426b74	False. 
+2a929e3	Silts and clays with a higher organic content: less dangerous than peat, but also unfavourable – their water content and compressibility are high.
+29eca6d	Organic silt and clay

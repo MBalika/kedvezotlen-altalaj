@@ -1,14 +1,10 @@
 342f6a6	As narrow as possible, so that less stress reaches the organic layer.
 15c4a2a	If the peat is near the surface, (partial) soil replacement is often used.
 ff405c1	Or a deepened shallow foundation takes the load to competent soil below the organic layer.
-6f62545	Dynamic actions and fluctuating groundwater are dangerous for organic soil.
-c4476fa	It shrinks considerably when it dries out.
 2538e1e	On organic soil, the larger settlement of the building must be allowed for at service connections.
 59093f0	A flexible connection that allows movement is needed.
 a2750dd	After made ground, organic soils cause the most damage.
 cc4d7a6	Organic deposits are found in many places in Hungary, and after made ground they cause the most damage.
-7020895	Weak, highly compressible organic soils and made ground are generally unsuitable for carrying loads.
-a96031f	They are relatively easy and unambiguous to recognise.
 ce31b18	Montmorillonite swells less than kaolinite.
 efb5e15	The other way round: montmorillonite swells the most, kaolinite barely.
 b005a0f	The swelling pressure of expansive clay can be above 100 kPa.
@@ -85,13 +81,6 @@ aea2e72	Separate interactive page: the link will be here soon
 610f3a1	Expansive clay
 6e4331d	Collapsible soil
 269731d	Result
-0199a17	${ok} / ${order.length} correct answers (${pct}%)
-05ae3b8	Excellent! With this knowledge you can found on unfavourable ground too.
-8af1a12	Good result. Review the chapters where you made mistakes.
-37b667b	It is worth going through the chapters once more, then trying again.
-cc4264e	Next statement →
-85ed5d3	Wrong. 
-5a9b647	Statement ${idx + 1} / ${order.length}
 200aaa9	Moisture state
 35f48ec	autumn drought
 151d602	dry summer

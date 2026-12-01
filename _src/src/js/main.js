@@ -7,6 +7,7 @@ import { QUIZ, DETECTIVE, TF } from './data.js';
 import { initSims } from './sim3d.js';
 import { startFormatting } from './guard.js';
 import { methodVideos } from './mvids.js';
+import { teszt } from './teszt.js';
 
 // Link of the separate "Védekezés a káros süllyedések ellen" page (set when it is deployed)
 const VEDEKEZES_URL = window.VEDEKEZES_URL || 'https://vedekezesakarossullyedesekellen.vercel.app';
@@ -132,6 +133,6 @@ safe(initSoilSVG, 'soil');
 [['cores', heroCores], ['compare', compare], ['videos', videos], ['videoStrip', videoStrip], ['methodVideos', methodVideos], ['clayMicro', clayMicro], ['criteria', criteria], ['season', season], ['storeys', storeys], ['rules', rules],
   ['loessMicro', loessMicro], ['oedometer', oedometer], ['sortGame', sortGame], ['stats', stats], ['gas', gas], ['improve', improve],
   ['embank', embank], ['peatGame', peatGame], ['peatBars', peatBars], ['settle', settle], ['timeCurve', timeCurve], ['bulb', bulb], ['peatTree', peatTree],
-  ['quizzes', quizzes], ['detective', detective], ['trueFalse', trueFalse], ['sims', initSims], ['nav', navigation], ['counts', counts], ['vedekezes', vedekezes], ['lang', langSwitch]].forEach(([n, f]) => safe(f, n));
+  ['quizzes', quizzes], ['detective', detective], ['trueFalse', trueFalse], ['teszt', teszt], ['sims', initSims], ['nav', navigation], ['counts', counts], ['vedekezes', vedekezes], ['lang', langSwitch]].forEach(([n, f]) => safe(f, n));
 startFormatting();   // sorkizárás + magyar elválasztás + nem törő egységek (formázás skill)
 window.__ready = true;

@@ -11,7 +11,7 @@
       <a href="#feltoltes" data-nav="feltoltes" data-ch="3"><i></i>Feltöltés</a>
       <a href="#szerves" data-nav="szerves" data-ch="4"><i></i>Szerves talaj</a>
       <a href="#osszevetes" data-nav="osszevetes">Összevetés</a>
-      <a href="#teszt" data-nav="teszt">Igaz / hamis</a>
+      <a href="#teszt" data-nav="teszt">Teszt</a>
     </nav>
     <a class="langbtn" id="langSw" href="en" hreflang="en" lang="en" aria-label="English version"><b>HU</b><span>EN</span></a>
     <button class="themebtn" id="themeBtn" type="button" aria-label="Világos / sötét téma">
@@ -43,7 +43,7 @@
         <div class="hero-actions">
           <a class="btn primary" href="#terfogatvaltozo">Kezdjük az agyaggal</a>
           <a class="btn" href="#sim-clay">3D talajlabor</a>
-          <a class="btn" href="#teszt">Igaz / hamis teszt</a>
+          <a class="btn" href="#teszt">Teszt és fogalomtár</a>
         </div>
         <div class="stats">
           <div class="stat"><b>4</b><span>talajtípus, 5 animáció</span></div>
@@ -105,7 +105,7 @@
       </div>
       <div class="video" data-video="1"></div>
 
-      <div class="sub">
+      <div class="sub" id="agyagasvanyok">
         <h3>Mi történik a talajban? <span class="tag">agyagásványok</span></h3>
         <p>A kövér agyag lemezes agyagásványokból áll. A montmorillonit (szmektit) rétegei közé víz épül be, a rácsa „szétnyílik”, a talaj duzzad. Kiszáradáskor a víz távozik, a talaj zsugorodik és összerepedezik. A kaolinit alig, az illit közepesen, a montmorillonit nagyon erősen duzzad. A száraz időben mozaikosan repedezett felszín árulkodó jel.</p>
         <div class="widget">
@@ -122,7 +122,7 @@
         </div>
       </div>
 
-      <div class="sub">
+      <div class="sub" id="felismeres-agyag">
         <h3>Hogyan ismerjük fel? <span class="tag">határértékek</span></h3>
         <p>Egy agyag akkor tekinthető térfogatváltozónak, ha az alábbi jellemzők teljesülnek. Állítsd be egy talajminta laboreredményeit, és nézd meg, mit mutat.</p>
         <div class="widget">
@@ -134,7 +134,7 @@
         </div>
       </div>
 
-      <div class="sub">
+      <div class="sub" id="evszakos">
         <h3>Az épület egész évben mozog <span class="tag">évszakos ciklus</span></h3>
         <p>Ha a talaj víztartalma ismét megnő (csapadékosabb időben, főleg télen és tavasszal), a duzzadó agyag megemeli a kis terhelésű épületet, a repedések szűkülnek, sokszor teljesen záródnak. Nyár végére, ősszel a zsugorodás miatt az épület süllyed, a repedések kinyílnak. Beavatkozás nélkül ez évről évre ismétlődik.</p>
         <div class="widget">
@@ -151,7 +151,7 @@
         <div class="note web"><b class="lbl">Rokon hatás · fagyhatás</b>Ugyanilyen évszakos emelés és süllyedés a <b>fagyhatás</b> is: ott a talajban megfagyó víz, a növekvő jéglencsék emelik meg az alapot, olvadáskor pedig a talaj visszaroskad. A síkalapokat érő többi hatással – rezgés, földrengés, üregnyitás, kimosás és fagy – a <a href="https://sikalapokaterohatasok.vercel.app/#fagy" target="_blank" rel="noopener">Síkalapokat érő hatások ↗</a> oldal foglalkozik, a fagyhatással külön fejezetben.</div>
       </div>
 
-      <div class="sub">
+      <div class="sub" id="kis-hazak">
         <h3>Miért a kis házak sérülnek? <span class="tag">83 / 13 / 4 %</span></h3>
         <div class="two two-mid">
           <div class="prose">
@@ -174,7 +174,7 @@
         <div class="sim" data-soil="clay"></div>
       </div>
 
-      <div class="sub">
+      <div class="sub" id="szabalyok-agyag">
         <h3>Tervezési szabályok <span class="tag">ellenőrzőlista</span></h3>
         <p>A térfogatváltozásból származó károk elkerülhetők, ha betartjuk az alábbi tapasztalati szabályokat. Pipáld ki, amit a terved teljesít, és figyeld, hogyan csökken a kockázat.</p>
         <div class="widget">
@@ -218,7 +218,7 @@
         <div class="fig"><b>3</b><span>feltétel kell egyszerre: talaj, terhelés, víz</span></div>
       </div>
 
-      <div class="sub">
+      <div class="sub" id="harom-feltetel">
         <h3>A roskadás három feltétele <span class="tag">kapcsold be őket</span></h3>
         <p>A roskadáshoz <b>roskadékony talaj, terhelés és víz</b> együttes jelenléte kell. Ha mindhárom megvan, akkor a talajtörés elleni biztonság növelésével, például alapszélesítéssel sem védhető meg az épület a gyors, hirtelen süllyedéstől. A nedves, telített lösz már a „puszta” terhelés hatására is roskad.</p>
         <div class="widget">
@@ -235,7 +235,7 @@
         </div>
       </div>
 
-      <div class="sub">
+      <div class="sub" id="odometer">
         <h3>Laborban: elárasztásos ödométeres vizsgálat <span class="tag">roskadási tényező</span></h3>
         <p>A mintát természetes víztartalmán terheljük, majd a választott terhelési fokozaton elárasztjuk. A roskadékony minta ekkor hirtelen többletösszenyomódást szenved. A roskadási tényező i<sub>r</sub> = Δh / h, ahol Δh az elárasztáskor bekövetkező összenyomódás, h a minta magassága.</p>
         <div class="widget">
@@ -253,7 +253,7 @@
         </div>
       </div>
 
-      <div class="sub">
+      <div class="sub" id="roskadasveszelyes">
         <h3>Melyik talaj roskadásveszélyes?</h3>
         <div class="cols cols-loess">
           <div class="card"><span class="k">1</span><h4>Lösz</h4><p>Szél hordta, laza vázú iszapos finomhomok, makropórusos szerkezettel. A szemcséket gyenge mész- és agyaghidak tartják, amelyeket a víz meggyengít.</p></div>
@@ -268,7 +268,7 @@
         <div class="sim" data-soil="loess"></div>
       </div>
 
-      <div class="sub">
+      <div class="sub" id="vedekezes-losz">
         <h3>Hogyan védekezzünk? <span class="tag">6 + 5 + 1</span></h3>
         <div class="two two-cards">
           <div>
@@ -315,14 +315,14 @@
       </div>
       <div class="video" data-video="3"></div>
 
-      <div class="sub">
+      <div class="sub" id="veszelyesseg">
         <h3>Mennyire veszélyes? <span class="tag">osztályozd</span></h3>
         <p>Anyaguk lehet talaj, építési és ipari törmelék, 10%-nál nagyobb szervesanyag-tartalmú anyag (meddőhányó, ipari hulladék), égési termék (salak, hamu), házi szemét és hulladék, valamint ezek keveréke. Nagyon veszélyes a házi szemét (kommunális hulladék) és a 8–10 évnél frissebb, tömörítetlen feltöltés.</p>
         <div class="sort" id="sortGame"></div>
         <div class="quiz-score" id="sortScore"></div>
       </div>
 
-      <div class="sub">
+      <div class="sub" id="statisztika">
         <h3>Hol és miért sérülnek az épületek? <span class="tag">hazai statisztika</span></h3>
         <div class="two">
           <div class="widget" style="margin-top:0">
@@ -337,7 +337,7 @@
         <p>A feltöltött területek tömörsége és összenyomhatósága tág határok között változhat. A laza feltöltések átázás hatására jelentős mértékben roskadhatnak. A talajon fekvő padozat és a ráállított válaszfalak közvetlenül a feltöltésre terhelnek, ezért sérülnek a leggyakrabban.</p>
       </div>
 
-      <div class="sub">
+      <div class="sub" id="gazok">
         <h3>Láthatatlan veszély: gázok <span class="tag">metán · cián</span></h3>
         <p>Gáz csak abban a feltöltésben képződik, amelyben házi szemét, lebomló szerves hulladék van: itt mérgező (például cián) és robbanásveszélyes gázok (metán) fejlődhetnek. A lebomló szerves anyagból képződő hulladéklerakó-gáz nagyjából fele-fele arányban metán és szén-dioxid. A metán a levegővel 5 és 15 térfogatszázalék között robbanóképes elegyet alkot, és a pincékben, padló alatt, közműbevezetéseknél gyűlik össze.</p>
         <div class="widget">
@@ -354,7 +354,7 @@
         <div class="note bad"><b class="lbl">Esettanulmány · Loscoe, Anglia, 1986</b>Egy egykori téglagyár agyaggödrét részben hulladékkal töltötték fel. A lerakóból kiáramló metán a ház alatti üregekben gyűlt össze, és a gázkazán gyújtólángja berobbantotta: a ház megsemmisült, a három lakó súlyosan megsérült. A légnyomás gyors esése (7 óra alatt 29 millibar) segítette a gáz kiáramlását. Az eset után Nagy-Britanniában alapjaiban szigorították a hulladéklerakó-gáz kezelését.</div>
       </div>
 
-      <div class="sub">
+      <div class="sub" id="iranyelvek">
         <h3>Tervezési irányelvek</h3>
         <p>Sokban hasonlítanak a roskadékony talajoknál látottakhoz.</p>
         <div class="cols cols4">
@@ -365,7 +365,7 @@
         </div>
       </div>
 
-      <div class="sub">
+      <div class="sub" id="javitas">
         <h3>Hogyan javítsuk a feltöltést? <span class="tag">módszerválasztó</span></h3>
         <p>A feltöltések állapotán a roskadékony talajokhoz hasonlóan lehet javítani. Add meg, milyen mélységig kell javítani és hol a talajvíz, és megmutatjuk, melyik módszer jöhet szóba.</p>
         <div class="widget">
@@ -403,7 +403,7 @@
       </div>
       <div class="video" data-video="4"></div>
 
-      <div class="sub">
+      <div class="sub" id="kaposvar">
         <h3>Töltés a tőzegen <span class="tag">Kaposvár, 1999–2003</span></h3>
         <p>Kaposvár északi elkerülő útja egy 150 m hosszú szakaszon egy halastavat keresztez. Itt 5,5–7 m vastag, vízzel telített, laza szerves üledék (tőzeg, szerves iszap) van, a víztartalma 260–500 %. A talajcsere túl drága lett volna, ezért az 5–12 m magas töltést lépcsőkben, ellensúlyozó padkákkal építették: a következő lépcső csak akkor kerülhetett fel, amikor az előző alatt a konszolidáció kellően előrehaladt. A töltés anyagának átlagosan 20–25 %-a csak a süllyedést pótolta – egy 12 m magas töltés alatt ez 2,4–3 m összenyomódás.</p>
         <div class="widget">
@@ -416,14 +416,14 @@
         </div>
       </div>
 
-      <div class="sub">
+      <div class="sub" id="felismeres-tozeg">
         <h3>Felismerés <span class="tag">melyik a tőzeg?</span></h3>
         <p>A szerves talajok könnyen felismerhetők: <b>sötét színűek</b> (fekete, sötétbarna, sötétszürke), <b>kis térfogatsúlyúak</b> (könnyűek), a <b>víztartalmuk nagy</b> (w &gt; 50–70%, de több száz % is lehet), és sok esetben <b>szálas, rostos</b> szerkezetűek. Melyik minta tőzeg?</p>
         <div class="cols" id="peatGame"></div>
         <div id="peatGameFb"></div>
       </div>
 
-      <div class="sub">
+      <div class="sub" id="szamokban">
         <h3>Számokban <span class="tag">víztartalom · modulus</span></h3>
         <div class="two">
           <div class="widget" style="margin-top:0"><div class="widget-head"><h4>Víztartalom (w)</h4></div><div class="widget-body"><div class="svgbox" id="wBars"></div><div class="cap">Rostos tőzegnél a víztartalom akár 2000% is lehet.</div></div></div>
@@ -431,7 +431,7 @@
         </div>
       </div>
 
-      <div class="sub">
+      <div class="sub" id="sullyedes">
         <h3>Mennyit süllyed? <span class="tag">s = Δσ · h / E<sub>oed</sub></span></h3>
         <p>Az összenyomódási modulus kicsi (300–2000 kPa), ezért ugyanakkora többletfeszültség a tőzegben sokszor akkora süllyedést okoz, mint egy homokrétegben.</p>
         <div class="widget">
@@ -448,7 +448,7 @@
         </div>
       </div>
 
-      <div class="sub">
+      <div class="sub" id="idobeli">
         <h3>Lassan és sokáig <span class="tag">konszolidáció + másodlagos kompresszió</span></h3>
         <p>A vízáteresztő képesség (k) kicsi, ezért a konszolidáció lassú. A szerves anyag bomlása miatt hosszan tart a másodlagos kompresszió. A szerves talaj ráadásul hőhatásra érzékeny, kiszáradáskor zsugorodik, és változó vastagságú.</p>
         <div class="widget">
@@ -464,7 +464,7 @@
         </div>
       </div>
 
-      <div class="sub">
+      <div class="sub" id="fedoreteg">
         <h3>Ha jó a fedőréteg: keskeny, sekély síkalap <span class="tag">feszültségi határmélység</span></h3>
         <p>A szerves réteget sok esetben jó állapotú fedőréteg (gyakran homok vagy iszapos homok) takarja. Ilyenkor először a kis mélységű síkalapozás lehetőségét kell megvizsgálni. A fedőréteg teherbírását minél jobban ki kell használni: minél kisebb szélességű legyen az alaptest, mert így a feszültségi határmélység lecsökken, és kisebb feszültség jut a szerves rétegre. A teljes süllyedés nem haladhatja meg a megengedettet.</p>
         <div class="widget">
@@ -481,7 +481,7 @@
         </div>
       </div>
 
-      <div class="sub">
+      <div class="sub" id="dontes">
         <h3>Alapozási döntés <span class="tag">válaszolj a kérdésekre</span></h3>
         <div class="widget"><div class="widget-head"><h4>Mit tegyünk szerves talajon?</h4></div><div class="widget-body"><div class="tree" id="peatTree"></div></div></div>
       </div>
@@ -492,7 +492,7 @@
         <div class="sim" data-soil="peat"></div>
       </div>
 
-      <div class="sub">
+      <div class="sub" id="szabalyok-szerves">
         <h3>További szabályok</h3>
         <div class="cols">
           <div class="card"><span class="k">felszínközelben</span><h4>Talajcsere vagy mélyített síkalap</h4><p>Ha a tőzeg a felszín közelében van, igen gyakran (részleges) talajcserét alkalmazunk, vagy a szerves réteg alatti, megfelelő teherbírású talajra alapozunk mélyített síkalappal.</p></div>
@@ -538,17 +538,32 @@
       </div>
     </section>
 
-    <!-- ============================================================ TRUE/FALSE -->
+    <!-- ============================================================ TESZT ÉS FOGALOMTÁR -->
     <section class="sec" id="teszt">
       <div class="sec-head">
         <div class="sec-num">?</div>
         <div>
-          <div class="eyebrow">Tudáspróba</div>
-          <h2>Igaz vagy hamis?</h2>
-          <p class="lede">Állítások mind a négy talajról. Minden válasz után megmutatjuk a magyarázatot. A végén látod, hány pontot értél el.</p>
+          <div class="eyebrow">Tudáspróba · rendező játék · igaz/hamis · fogalomtár</div>
+          <h2>Teszt és fogalomtár</h2>
+          <p class="lede">Ellenőrizd, mennyi maradt meg a négy talajról! Előbb tizennégy döntésről mondd meg, hogy segít-e, aztán negyven állításról, hogy igaz-e – minden válasz után rövid magyarázatot kapsz. A végén a kereshető fogalomtár segít az ismétlésben.</p>
         </div>
       </div>
-      <div class="tf" id="tfGame"></div>
+      <div class="sub" id="rendezo">
+        <h3>Segít vagy árt? <span class="tag">01 · rendező játék</span></h3>
+        <p>Mindegyik döntés vagy helyzet szerepel valamelyik fejezetben. Húzd a kártyákat a megfelelő dobozba, vagy koppints egy kártyára, majd a dobozra.</p>
+        <div id="srt"></div>
+      </div>
+      <div class="sub" id="igazhamis">
+        <h3>Negyven állítás <span class="tag">02 · igaz/hamis</span></h3>
+        <p>Az állítások a fejezetek sorrendjében követik egymást: térfogatváltozó agyag, roskadékony talaj, feltöltés, szerves talaj. Válaszolj mindegyikre – az eredményed a ragadós sávban látszik.</p>
+        <div class="tfbox" id="tfGame"></div>
+      </div>
+      <div class="sub" id="fogalomtar">
+        <h3>Fogalmak A-tól Z-ig <span class="tag">03 · fogalomtár</span></h3>
+        <p>Az oldal 54 fogalma ábécérendben. Keress rá egy szóra, vagy szűrj talajra, és az „Ugrás a fejezethez” linkkel nézd meg a fogalom helyét az anyagban.</p>
+        <div id="gloss"></div>
+        <p class="gl-back"><a href="#top">↑ Vissza az elejére</a></p>
+      </div>
     </section>
 
     <!-- ============================================================ DEFENSE LINK -->

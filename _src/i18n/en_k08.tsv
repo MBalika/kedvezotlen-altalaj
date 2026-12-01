@@ -17,10 +17,6 @@ d6839d1	soil replacement
 d36df9d!	${right} / ${qs.length} correct${done === qs.length && right === qs.length ? ' · Hibátlan!' : ''}
 bf5d941!	${right} / ${DETECTIVE.length} cases solved
 21f4bb4!	${right} / ${items.length} correct
-7165d69	Correct! 
-6888643	True.
-1337f76	False.
-df12966	${ok} correct so far
 2306d01	True
 e7676db	False
 6f749fd	no tree
