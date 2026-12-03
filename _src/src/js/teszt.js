@@ -136,7 +136,7 @@ const GL = [
   { k: '3', t: 'Vibrolap, vibrohenger', go: 'javitas', d: 'Felszíni tömörítő eszközök: vibrolappal 10–30 cm, vibrohengerrel 30–50 cm vastag réteg tömöríthető.' },
   { k: '3', t: 'Ejtett döngölőlap', go: 'javitas', d: 'Nehéz lap ejtegetése: 2–4 m vastag feltöltés tömöríthető vele. Roskadékony talajon 3–5 tonnás lapot ejtenek 3–5 m magasról.' },
   { k: '3', t: 'Talajkiszorításos cölöp', go: 'javitas', d: 'Kiszorítja és tömöríti a környező talajt, és egyben merevítő elemként is működik az építmény alatt.' },
-  { k: '3', t: 'Cementinjektálás feltöltésben', go: 'javitas', d: 'Kis mennyiségű bentonittal, felülről lefelé kell végezni – a talajba juttatott cement kitölti a feltöltés hézagait.' },
+  { k: '3', t: 'Cementinjektálás feltöltésben', go: 'javitas', d: 'Kis mennyiségű bentonittal, felülről lefelé kell végezni – a talajba juttatott cement kitölti a feltöltés hézagait. Azért felülről, mert a már kiinjektált felső zóna lezárja a felszín felé vezető utat, így a mélyebb szakaszokban a habarcs nem tör fel a nagy hézagú feltöltésben. Egyenletes, jól áteresztő talajban (lásd a védekezés tananyagát) ezzel szemben csőfelhúzás közben, alulról felfelé injektálnak.' },
   { k: '3', t: 'Hazai kárstatisztika', go: 'statisztika', d: 'A károsodott szerkezeti elemek 40%-a, a válaszfalak 57%-a, a padozatok 70%-a állt feltöltésen; a károk 87%-át víz váltotta ki.' },
   // szerves talaj
   { k: '4', t: 'Szerves talaj', go: 'szerves', d: 'Sötét színű, könnyű, nagy víztartalmú, gyakran rostos talaj. A feltöltés mellett ez okozza a legtöbb károsodást.' },
