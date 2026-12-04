@@ -108,7 +108,7 @@ function navigation() {
     const y = window.scrollY + window.innerHeight * 0.4;
     const t = Math.min(1, Math.max(0, (y - a.offsetTop) / (b.offsetTop - a.offsetTop)));
     marker.style.top = (t * (log.clientHeight - 3)) + 'px';
-    depth.textContent = (t * 20).toFixed(1).replace('.', EN ? '.' : ',') + ' m';
+    { const dt = (t * 20).toFixed(1).replace('.', EN ? '.' : ',') + ' m'; if (depth.__t !== dt) { depth.__t = dt; depth.textContent = dt; } }
   };
   addEventListener('scroll', onScroll, { passive: true }); onScroll();
 }
