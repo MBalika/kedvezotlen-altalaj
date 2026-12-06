@@ -15,10 +15,10 @@ WIN = {'2': [[153, 159.8, 'dong'], [163.2, 167.8, 'tj7']],
 VED, MEL = 'https://vedekezesakarossullyedesekellen.vercel.app', 'https://melyalapozasok.vercel.app'
 YT = 'https://www.youtube.com/watch?v='
 D = {  # kulcs: (magyar név, angol név, magyar forrás, angol forrás, magyar cím, angol cím)
- 'dong': ('Ejtett döngölés', 'Dynamic compaction', 'valós felvétel · BME · YouTube', 'real footage · Geotech Project', YT + 'LtSalNj4ByQ', YT + 'VNDEW8acU_0'),
- 'vibro': ('Vibroflotáció', 'Vibroflotation', 'valós felvétel · BME · YouTube', 'real footage · Geotech Project', YT + 'Gca4PGhTC5o', YT + 'I1M6afZLrxo'),
- 'fdp': ('Talajkiszorításos cölöp', 'Displacement piles', 'valós felvétel · BME · YouTube', 'real footage · Geotech Project', YT + 'hwP8iZzAq6I', YT + 'Mps1k494kSo'),
- 'inj': ('Injektálás', 'Grouting', 'valós felvétel · BME · YouTube', 'real footage · Geotech Project', YT + 'CgKwZBWn_xM', YT + 'bVTljbQcE6U'),
+ 'dong': ('Ejtett döngölés', 'Dynamic compaction', 'Így néz ki a valóságban', 'This is what it looks like in reality', YT + 'LtSalNj4ByQ', YT + 'VNDEW8acU_0'),
+ 'vibro': ('Vibroflotáció', 'Vibroflotation', 'Így néz ki a valóságban', 'This is what it looks like in reality', YT + 'Gca4PGhTC5o', YT + 'I1M6afZLrxo'),
+ 'fdp': ('Talajkiszorításos cölöp', 'Displacement piles', 'Így néz ki a valóságban', 'This is what it looks like in reality', YT + 'hwP8iZzAq6I', YT + 'Mps1k494kSo'),
+ 'inj': ('Injektálás', 'Grouting', 'Így néz ki a valóságban', 'This is what it looks like in reality', YT + 'CgKwZBWn_xM', YT + 'bVTljbQcE6U'),
  'tj1': ('Talajcsere', 'Soil replacement', 'animáció · Védekezés app', 'animation · Protection app', VED + '/video/tj1.html', VED + '/video/en/tj1.html'),
  'tj7': ('Előterhelés', 'Preloading', 'animáció · Védekezés app', 'animation · Protection app', VED + '/video/tj7.html', VED + '/video/en/tj7.html'),
  'mv1': ('Mélyalapozás', 'Deep foundations', 'animáció · Mélyalapozások app', 'animation · Deep foundations app', MEL + '/video/v1.html', MEL + '/video/en/v1.html'),
