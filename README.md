@@ -50,3 +50,7 @@ A videók zenéje (2026-11) valódi hangszerek felvett mintáiból készült –
 - **Videósáv** a bevezető alatt (mind az öt animáció egy sorban, keskeny kijelzőn oldalra húzható).
 - **Betűk helyből:** `fonts/` (Archivo, Atkinson Hyperlegible, IBM Plex Mono – SIL Open Font License).
 - **Átnéző eszközök:** `_src/qa/` (audit, végigfényképezés, talajlabor-fényképek).
+
+## Net nélküli használat (2026-12-26)
+
+A gyökérben lévő `sw.js` (az Alapozás-sorozat közös service workere: hálózat az első, a tároló csak net nélkül szolgál ki) és az `offline.json` (az előre elmenthető fájlok listája: tananyag, magyar / angol videók) a `MBalika/BME-Alapozas` repó `_src/pwa/` mappájából való. A service workert és a láblécben látható „Net nélkül is” sávot a közös lábléc (`alapozas-lablec.js`) kezeli – ebben a repóban ehhez más nem kell. Ha új fájl készül vagy fájl szűnik meg (kép, videó, aloldal), a lista frissítése: `python3 <BME-Alapozas>/_src/pwa/offline.py <ennek a repónak a mappája>`. A közös kereső és fogalomtár (bme-alapozas.vercel.app/kereso) adatai ennek az appnak a kész oldalából készülnek: ha a fogalomtár, egy fejezetcím vagy egy horgony változik, ott kell újrafuttatni a `_src/kereso/scrape.mjs`-t és a `build.py`-t.
